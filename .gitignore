@@ -2,3 +2,4 @@
 .env
 !requirements.txt
 .venv
+iran_laws.db
